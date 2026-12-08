@@ -1,0 +1,20 @@
+{
+  "name": "pybatfish",
+  "package": "pybatfish",
+  "version": "1.0.0",
+  "title": "مكتبة pybatfish — مكتبة docs للغة APL للغة APL",
+  "description": "مكتبة docs للغة APL. كلمات عربية للغة APL تلف حزمة docs.",
+  "entry": "pybatfish_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pybatfish"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pybatfish"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pybatfish"
+}
